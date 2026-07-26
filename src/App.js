@@ -1,23 +1,11 @@
-import logo from './logo.svg';
-import './App.css';
+// App.js — root component
+import PlayersList from "./PlayersList";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ backgroundColor: "#f5f7fa", minHeight: "100vh", paddingTop: "20px" }}>
+      <h1 style={{ textAlign: "center", color: "#333" }}>Players Roster</h1>
+      <PlayersList />
     </div>
   );
 }
